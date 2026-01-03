@@ -1,0 +1,7 @@
+{
+  "name": "Copy of LuxeWardrobe AI",
+  "description": "Your digital AI-powered fashion assistant. Upload your clothes, organize your wardrobe, and get personalized outfit suggestions for any occasion using Gemini 3.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
